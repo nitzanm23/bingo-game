@@ -1,3 +1,9 @@
+/**
+ * Bingo Game: engine tests.
+ *
+ * The deck, cards, called names, winning lines, the free square, and round results.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -29,6 +35,7 @@ const cardOf = (columns) => {
   card[FREE_INDEX] = FREE;
   return card;
 };
+
 const range = (from) => Array.from({ length: 5 }, (_, i) => from + i);
 const CARD = cardOf([range(1), range(16), range(31), range(46), range(61)]);
 

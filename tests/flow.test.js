@@ -1,3 +1,10 @@
+/**
+ * Bingo Game: game flow tests.
+ *
+ * Full matches in a fake DOM: marking rules, lives, wins, draws, the computer's timing, pause, and
+ * keyboard movement.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { installFakeDom, freshImport } from "./helpers/fake-dom.js";

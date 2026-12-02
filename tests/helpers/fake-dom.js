@@ -1,5 +1,5 @@
 /**
- * Bingo Game tests: a small simulated browser.
+ * Bingo Game: a small simulated browser for tests.
  *
  * Builds one fake element for every id in index.html, plus a controllable clock, timers, Audio,
  * and storage, so the real game modules can run in Node. It checks behavior, not layout:

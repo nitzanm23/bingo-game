@@ -1,3 +1,9 @@
+/**
+ * Bingo Game: storage tests.
+ *
+ * Defaults, saved settings and stats, tampered data, and a storage that throws.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createStore } from "../scripts/storage.js";

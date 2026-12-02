@@ -1,3 +1,10 @@
+/**
+ * Bingo Game: audio tests.
+ *
+ * Lazy loading, music and effect switches, replaying effects, and a music start the browser
+ * blocks.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createAudioController } from "../scripts/audio.js";

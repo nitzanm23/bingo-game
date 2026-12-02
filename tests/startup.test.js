@@ -1,3 +1,9 @@
+/**
+ * Bingo Game: startup tests.
+ *
+ * Wiring every control at startup, restoring the difficulty, and the result dialog's Escape key.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { installFakeDom, freshImport } from "./helpers/fake-dom.js";
