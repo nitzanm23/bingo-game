@@ -112,6 +112,7 @@ export function init({ storage } = {}) {
   return { difficulty };
 }
 
+/** Sets the round length for the next match ("easy", "normal", or "hard") and remembers it. */
 export function setDifficulty(level) {
   if (!(level in DIFFICULTIES)) return;
   difficulty = level;
@@ -376,6 +377,10 @@ function stopClock() {
   ticker = null;
 }
 
+/**
+ * The player's tap on a number: a correct mark, a repeat (no penalty), or a wrong mark that costs a
+ * life.
+ */
 export function markNumber(number) {
   if (!match?.active || paused) return;
   tick(); // settle a round that ended just before this click
@@ -452,6 +457,7 @@ function renderPauseButton() {
   setIcon(dom.pauseIcon, paused ? "play" : "pause");
 }
 
+/** Pauses or resumes the match. A round that just ended is settled before the clock freezes. */
 export function togglePause() {
   if (!match?.active) return;
   if (!paused) tick(); // a round that just ended is settled before the clock freezes
@@ -465,6 +471,7 @@ export function togglePause() {
   audio.syncMusic();
 }
 
+/** Switches the background music on or off and remembers the choice. */
 export function toggleMusic() {
   const on = !audio.isMusicOn();
   audio.setMusic(on);
@@ -472,6 +479,7 @@ export function toggleMusic() {
   store.update({ music: on });
 }
 
+/** Switches the sound effects on or off and remembers the choice. */
 export function toggleEffects() {
   const on = !audio.isEffectsOn();
   audio.setEffects(on);
