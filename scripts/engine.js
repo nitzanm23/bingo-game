@@ -3,7 +3,7 @@
  *
  * Pure functions with no DOM, timers, or audio, so the rules run the same in the browser and in
  * the Node test suite. Cards follow classic 75-ball bingo: each column draws from its own range
- * (B 1–15, I 16–30, N 31–45, G 46–60, O 61–75) and the centre square is free.
+ * (B 1-15, I 16-30, N 31-45, G 46-60, O 61-75) and the centre square is free.
  */
 
 export const SIZE = 5;
@@ -11,12 +11,12 @@ export const RANGE = 75;
 export const COLUMNS = Object.freeze(["B", "I", "N", "G", "O"]);
 export const NUMBERS_PER_COLUMN = RANGE / SIZE;
 
-/** Board value of the free centre square. Real numbers are 1–75, so 0 never collides. */
+/** Board value of the free centre square. Real numbers are 1-75, so 0 never collides. */
 export const FREE = 0;
 export const FREE_INDEX = Math.floor((SIZE * SIZE) / 2);
 
 /**
- * Returns a shuffled copy of the given values (Fisher–Yates).
+ * Returns a shuffled copy of the given values (Fisher-Yates).
  * @param {number[]} values
  * @param {() => number} [random] - returns a number in [0, 1), like Math.random
  */
@@ -39,7 +39,7 @@ export function createDeck(random = Math.random) {
 
 /**
  * A 5×5 card stored row by row: index = row × 5 + column.
- * Each column holds five different numbers from its own range; the centre is FREE.
+ * Each column holds five different numbers from its own range. The centre is FREE.
  */
 export function createCard(random = Math.random) {
   const columns = COLUMNS.map((_, column) => {
@@ -84,7 +84,7 @@ export function isCovered(card, marks, index) {
   return card[index] === FREE || marks.has(card[index]);
 }
 
-/** Squares covered in the card's most complete line (0–5). */
+/** Squares covered in the card's most complete line (0-5). */
 export function progress(card, marks) {
   return Math.max(
     ...LINES.map(

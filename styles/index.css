@@ -3,7 +3,7 @@
  *
  * Mobile first: one column with the player's card on top. From 900px the computer's card and the
  * caller's board move to a side panel. Cards keep the original pastel gradients and hand-drawn
- * X marks; the call ball and caller's board use the classic B-I-N-G-O column colors.
+ * X marks. The call ball and caller's board use the classic B-I-N-G-O column colors.
  */
 
 /* ========== UTILITIES ========== */
@@ -253,7 +253,7 @@ html.is-loaded .setup-screen__card {
   cursor: pointer;
 }
 
-/* The radio stays in the page for keyboards and screen readers; the label is the visible pill. */
+/* The radio stays in the page for keyboards and screen readers. The label is the visible pill. */
 .difficulty__option input {
   position: absolute;
   opacity: 0;

@@ -38,14 +38,14 @@
 
 It has no framework and no build step. The rules live in a pure JavaScript module with no DOM, which lets a suite of 45 automated tests run the real game logic in Node, from card generation to complete scripted matches.
 
-> **Scope:** A single-player game that runs entirely in the browser. There are no accounts or online play; settings and your win/loss record are saved on your own device.
+> **Scope:** A single-player game that runs entirely in the browser. There are no accounts or online play. Settings and your win/loss record are saved on your own device.
 
 ---
 
 ## 🎲 How to Play
 
 1. Pick a difficulty: **Easy** (7 s per call), **Normal** (5 s), or **Hard** (3.5 s).
-2. Each card has five columns, B, I, N, G, and O, each with its own range of numbers (B 1–15 … O 61–75). The centre square is free.
+2. Each card has five columns, B, I, N, G, and O, each with its own range of numbers (B 1-15 … O 61-75). The centre square is free.
 3. A ball is called every round, for example **G-52**. If it is on your card, tap or click it. Earlier calls stay valid, so a missed number can still be marked later.
 4. The computer marks its own card 1.7 seconds after each call.
 5. A full row, column, or diagonal counts when the round ends. If you both complete a line in the same round, it is a draw.
@@ -116,7 +116,7 @@ npm test
 | `tests/startup.test.js` | Button wiring, restoring the saved difficulty, Escape on the result dialog                                                        |
 | `tests/assets.test.js`  | Unique ids, ARIA references, every file, sound, and icon the code uses, README links                                              |
 
-The flow tests run the real `game.js` against a small fake DOM, a controllable clock, and a fake `Audio` (`tests/helpers/fake-dom.js`), so a full match plays out in milliseconds. They check behavior, not layout; the layout was checked in Chrome at 390px and 1440px, with axe-core and Lighthouse.
+The flow tests run the real `game.js` against a small fake DOM, a controllable clock, and a fake `Audio` (`tests/helpers/fake-dom.js`), so a full match plays out in milliseconds. They check behavior, not layout. The layout was checked in Chrome at 390px and 1440px, with axe-core and Lighthouse.
 
 ---
 

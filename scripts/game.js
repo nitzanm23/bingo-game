@@ -145,7 +145,7 @@ function renderStats() {
       : `Played ${played} · Wins ${wins} · Losses ${losses} · Draws ${draws}`;
 }
 
-/** The caller's board: all 75 balls in B–I–N–G–O rows, lit up as they are called. */
+/** The caller's board: all 75 balls in B-I-N-G-O rows, lit up as they are called. */
 function renderCalledBoard() {
   dom.calledBoardBody.replaceChildren();
   dom.calledCells = new Map();
@@ -166,7 +166,7 @@ function renderCalledBoard() {
 }
 
 /**
- * Builds a card as table rows. The player's squares are buttons; the computer's are text.
+ * Builds a card as table rows. The player's squares are buttons. The computer's are text.
  * @param {HTMLElement} body - the card's <tbody>
  * @param {number[]} card
  * @param {{ interactive?: boolean }} [options]
@@ -239,7 +239,7 @@ function renderClock() {
 }
 
 // --- Keyboard navigation on the player's card ---
-/** Arrow keys, Home and End move between squares; the free centre square is skipped. */
+/** Arrow keys, Home and End move between squares. The free centre square is skipped. */
 function moveFocus(event, index) {
   const steps = {
     ArrowUp: -SIZE,
@@ -313,7 +313,7 @@ export function startGame(setup = {}) {
 
   audio.syncMusic();
   nextCall();
-  // The start screen may have been scrolled; begin the match with the current call in view.
+  // The start screen may have been scrolled. Begin the match with the current call in view.
   window.scrollTo?.(0, 0);
   dom.pauseButton.focus({ preventScroll: true });
   lastTick = performance.now();
